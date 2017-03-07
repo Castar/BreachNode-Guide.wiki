@@ -5,6 +5,8 @@ in test mode, all services will free, but when disabled test mode, all data will
 so don't operate server if our server is in test mode.
 
 == test mode history ==
+
+
 2017 March 07 ~ 2017 March 09 : Free Open Beta Test
 
 You will need to charge credits to create server, but payment process will be skipped.
