@@ -1,1 +1,1 @@
-1. First, You need to [[Charge the Credits|English/How to charge the credits.]]
+1. First, You need to [[Charge the Credits|English How to charge the credits]]
