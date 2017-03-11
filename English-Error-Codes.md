@@ -18,3 +18,8 @@ Our Server is currently offline and Can't complete your request.
 => 이 문서는 한국어로도 이용하실 수 있습니다. [[한국어로 ERR_NOT_ENOUGH_BALANCE 보기|Korean 에러 코드#err_not_enough_balance]]
 
 You don't have enough balance to complete this action.
+# ERR_ENGLISH_AND_DIGITS_ONLY
+=> 이 문서는 한국어로도 이용하실 수 있습니다. [[한국어로 ERR_ENGLISH_AND_DIGITS_ONLY 보기|Korean 에러 코드#err_english_and_digits_only]]
+
+You only can use English and digits on server name.
+To make non-English name, Please use alias after creating server.
