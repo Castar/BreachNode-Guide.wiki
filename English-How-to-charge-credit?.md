@@ -1,0 +1,1 @@
+That's easy. Go to payments -> Add Credits. Then you can charge credit on there.
