@@ -1,0 +1,1 @@
+Renew server is easy. Just go to new server menu, and use same name to renew it.
