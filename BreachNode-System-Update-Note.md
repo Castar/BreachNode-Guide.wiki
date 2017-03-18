@@ -13,3 +13,7 @@ Now frozen server will killed
 V2.1
 
 Fix Live Console not show some messages(with live console server)
+
+V2.4
+
+Now Restart will not problem to operate service
